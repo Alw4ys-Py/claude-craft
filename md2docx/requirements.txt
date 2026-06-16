@@ -1,0 +1,8 @@
+# md2docx dependencies
+python-docx>=1.2.0
+
+# Build (optional, for macOS .app packaging)
+# py2app>=0.28
+
+# GUI enhancement (optional)
+# ttkbootstrap>=1.10
