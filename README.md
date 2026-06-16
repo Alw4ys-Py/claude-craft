@@ -21,7 +21,6 @@
 将 Markdown 文档转换为排版精美的 `.docx` 文件。
 
 - Pandoc + python-docx 转换引擎
-- 浏览器提供 iOS 深色原生风格交互界面
 - 支持表格、LaTeX 数学公式、目录、页码、代码高亮
 - 拖拽操作，批量转换
 - macOS / Windows / Linux 均可用
